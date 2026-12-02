@@ -1,1 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="min_abs_sum_flowchart" name="Блок-схема">
+    <mxGraphModel dx="1280" dy="860" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
 
+        <mxCell id="m_start" value="Начало (main)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="320" y="20" width="190" height="42" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m_init" value="Объявление a[MAX_SIZE], n, i, min_index; sum = 0; setlocale(LC_CTYPE, &quot;RUS&quot;); Вывод заголовка" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="235" y="82" width="360" height="58" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m_in_n" value="Ввод n" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="335" y="160" width="160" height="42" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m_chk_n" value="scanf != 1 или n &lt; 1 или n &gt; MAX_SIZE" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="295" y="222" width="240" height="64" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m_err_n" value="Вывод ошибки размера массива" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="570" y="233" width="210" height="44" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m_end1" value="Конец (return 1)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="580" y="302" width="190" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m_loop_in" value="i = 0; i &lt; n; i++" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="310" y="315" width="210" height="56" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m_in_el" value="Ввод a[i]" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="335" y="395" width="160" height="42" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m_chk_el" value="scanf != 1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="335" y="458" width="160" height="54" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m_err_el" value="Вывод ошибки ввода элемента" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="555" y="463" width="215" height="44" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m_end2" value="Конец (return 1)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="568" y="528" width="190" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m_out_arr" value="Вывод введённого массива a[0..n-1]" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="255" y="542" width="320" height="46" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m_call_min" value="min_index = find_min_abs_index(a, n)" st
+
+
+yle="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="255" y="610" width="320" height="46" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m_out_min" value="Вывод: a[min_index] и min_index" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="265" y="676" width="300" height="46" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m_chk_last" value="min_index == n - 1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="310" y="742" width="210" height="56" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m_last_out" value="Вывод: элемент в конце; Сумма элементов после него: 0" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="60" y="820" width="265" height="52" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m_loop_sum" value="i = min_index + 1; i &lt; n; i++" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="405" y="818" width="235" height="58" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m_add_sum" value="sum += a[i]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="452" y="898" width="140" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m_out_sum" value="Вывод суммы sum" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="432" y="960" width="180" height="44" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m_end0" value="Конец (return 0)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="320" y="1028" width="190" height="42" as="geometry" />
+        </mxCell>
+
+        <mxCell id="f_start" value="Начало find_min_abs_index(a[], n)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="275" y="1105" width="280" height="42" as="geometry" />
+        </mxCell>
+
+        <mxCell id="f_init" value="min_index = 0" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="340" y="1167" width="150" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="f_loop" value="i = 1; i &lt; n; i++" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="315" y="1227" width="200" height="56" as="geometry" />
+        </mxCell>
+
+        <mxCell id="f_cmp" value="abs(a[i]) &lt; abs(a[min_index])" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="285" y="1305" width="260" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="f_upd" value="min_index = i" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="340" y="1388" width="150" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="f_ret" value="Возврат min_index" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#ffffff;strokeColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="315" y="1452" width="200" height="42" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e1" edge="1" parent="1" source="m_start" target="m_init"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e2" edge="1"
+
+
+parent="1" source="m_init" target="m_in_n"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="m_in_n" target="m_chk_n"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e4" value="Да" edge="1" parent="1" source="m_chk_n" target="m_err_n"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="m_err_n" target="m_end1"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e6" value="Нет" edge="1" parent="1" source="m_chk_n" target="m_loop_in"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e7" value="Да" edge="1" parent="1" source="m_loop_in" target="m_in_el"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="m_in_el" target="m_chk_el"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e9" value="Да" edge="1" parent="1" source="m_chk_el" target="m_err_el"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="m_err_el" target="m_end2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e11" value="Нет" edge="1" parent="1" source="m_chk_el" target="m_loop_in"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="220" y="485" /><mxPoint x="220" y="343" /></Array></mxGeometry></mxCell>
+        <mxCell id="e12" value="Нет" edge="1" parent="1" source="m_loop_in" target="m_out_arr"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="160" y="343" /><mxPoint x="160" y="530" /><mxPoint x="415" y="530" /></Array></mxGeometry></mxCell>
+        <mxCell id="e13" edge="1" parent="1" source="m_out_arr" target="m_call_min"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e14" edge="1" parent="1" source="m_call_min" target="m_out_min"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e15" edge="1" parent="1" source="m_out_min" target="m_chk_last"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e16" value="Да" edge="1" parent="1" source="m_chk_last" target="m_last_out"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="192" y="770" /></Array></mxGeometry></mxCell>
+        <mxCell id="e17" edge="1" parent="1" source="m_last_out" target="m_end0"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="192" y="1049" /></Array></mxGeometry></mxCell>
+        <mxCell id="e18" value="Нет" edge="1" parent="1" source="m_chk_last" target="m_loop_sum"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="522" y="770" /></Array></mxGeometry></mxCell>
+        <mxCell id="e19" value="Да" edge="1" parent="1" source="m_loop_sum" target="m_add_sum"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e20" edge="1" parent="1" source="m_add_sum" target="m_loop_sum"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="670" y="918" /><mxPoint x="670" y="847" /></Array></mxGeometry></mxCell>
+        <mxCell id="e21" value="Нет" edge="1" parent="1" source="m_loop_sum" target="m_out_sum"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="375" y="847" /><mxPoint x="375" y="948" /><mxPoint x="522" y="948" /></Array></mxGeometry></mxCell>
+        <mxCell id="e22" edge="1" parent="1" source="m_out_sum" target="m_end0"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="522" y="1049" /></Array></mxGeometry></mxCell>
+
+        <mxCell id="e23" edge="1" parent="1" source="f_start" target="f_init"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e24" edge="1" parent="1" source="f_init" target="f_loop"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e25" value="Да" edge="1" parent="1" source="f_loop" target="f_cmp"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e26" value="Да" edge="1" parent="1" sour
+
+
+ce="f_cmp" target="f_upd"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e27" edge="1" parent="1" source="f_upd" target="f_loop"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="220" y="1408" /><mxPoint x="220" y="1255" /></Array></mxGeometry></mxCell>
+        <mxCell id="e28" value="Нет" edge="1" parent="1" source="f_cmp" target="f_loop"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="590" y="1335" /><mxPoint x="590" y="1255" /></Array></mxGeometry></mxCell>
+        <mxCell id="e29" value="Нет" edge="1" parent="1" source="f_loop" target="f_ret"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="640" y="1255" /><mxPoint x="640" y="1438" /><mxPoint x="415" y="1438" /></Array></mxGeometry></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
